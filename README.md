@@ -36,7 +36,7 @@ Most of my repositories are private: client work and products that are not relea
 | SF3D AI Lab | Research notes on multi-agent cognition running on AMD RDNA4 hardware: lab notes, negative results included, and a news feed assembled by agents. | Live · 2026 → | [sf3d.fi](https://sf3d.fi) |
 | ReviewGlass | Open source (Apache-2.0). A Windows 11 desktop companion for AI-assisted coding sessions: a magnifier glass over the session, a panel of every running session with the account quota, and the agent's edits as a live diff. Tauri v2, Rust core. | Pre-alpha · daily use · 2026 → | [github.com/Sunrisesoftware-app/reviewglass](https://github.com/Sunrisesoftware-app/reviewglass) |
 | HomeTeam | The application my family runs the week on: a shared Today view for the day's tasks and the family calendar, and an economy each family sets for itself. | In use · my own family · 2026 → | [sunrisesoftware.app/hometeam](https://sunrisesoftware.app/hometeam/) |
-| Salpa Defence | A local AI appliance and software layer for environments cloud services cannot legally reach. Sales demo in production since August 2026; product core under way. | Venture · 2026 → | private demo |
+| Salpa Defence | Local AI for companies whose material cannot leave the building. Sales demo in production since July 2026. The product's final form is not decided. | Venture · 2026 → | private demo |
 | SpectralForge | Companion to MasterForge: diagnoses and repairs the spectral deficiencies of AI-generated and codec-damaged audio. | Closed beta · 2026 → | [spectral.masterforge.app](https://spectral.masterforge.app) |
 
 <!-- facts:end -->
