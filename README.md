@@ -1,12 +1,39 @@
-![Petri Korhonen: health tech, audio, research tooling and AI infrastructure](banner.svg)
+![Petri Korhonen, Full-stack AI Developer: I build AI systems end to end and lead the work around them.](banner.svg)
 
 # Petri Korhonen
 
-Founder of [Sunrise Software Oy](https://sunrisesoftware.app), an independent software studio in Tampere, Finland, established 2024.
+Full-stack AI Developer in Tampere, Finland. I build AI systems end to end and lead the work around them: people, agents and decisions in one place. I work through [Sunrise Software Oy](https://sunrisesoftware.app), the company I founded in 2025.
 
-Twenty years in clinical physiotherapy. A decade of extreme overclocking under the alias SF3D. Now building software across health tech, audio, research tooling and AI infrastructure, and every tool I build is one I use daily.
+Twenty years in clinical physiotherapy. Twenty-five years of overclocking, ten of them professionally under the alias SF3D. Now I design and build complete software systems with AI agents, from the data model and the infrastructure to the interface and the operations. None of it is improvised: the work runs inside a system that records every decision and every change, and that system is developed along with the products.
 
 Most of my repositories are private: client work and products that are not released yet. This page is the public description of what they contain, and the contribution graph counts the private ones.
+
+## How I work
+
+I run my projects from **Atlas**, a workspace I built for it. Its front page shows what I have not read, what waits for my approval and what waits for my decision, and I act on a row where I read it. Every system is held in one model: its modules, the connections between them, and the decisions with their reasons. A project's timeline shows on my phone what is decided, what is waiting and on whom, and what comes next.
+
+A project in Atlas can be opened to a partner by name, and they see only what they were given. They join with their own Claude or with Atlas Connect, the phone app I built: messages, files, the timeline and the work list. A decision that is theirs waits for them there and is recorded under their name with the date.
+
+At the CASSINI hackathon in November 2026 our team of four worked in one team room in Atlas, each with their own Claude, where everyone could read every document. Two of us wrote code in one repository, each with our own Claude Code, so I built a code channel during the event: the two sessions told each other in short lines where they were: working, blocked, waiting for review, done, handing over or asking.
+
+A decision is recorded with its reason and the name of who made it. After I decide, a room of models from two vendors answers the same question without being told my choice, and when it disagrees I read its reasons and decide again ([how the rooms work](https://sunrisesoftware.app/rooms/)). Every change to the decision records goes into a log built as a Merkle tree, timestamped by three outside services, and a one-file verifier checks it without Atlas.
+
+## How the work is kept true
+
+I build with AI agents, and nothing is left to chance. This is the structure the work runs inside:
+
+- **The contract comes first.** Before an agent builds, I write what it owns and the conditions the result must meet. Its report is a claim: I read the result myself.
+- **Nothing closes on its maker's word.** In Atlas a finished task is closed by a second model that sees only the evidence, and a dispute comes to me.
+- **The model is checked against the code every day.** Each repository's main branch is compared with the model daily, so the description cannot drift from what is built.
+- **A fact is read from its source.** What a public page says about a product is read from that product's repository when the page is written, never from memory or a summary.
+- **A guard has to be able to fail.** Every check that forbids something carries its own test: text that must be caught and text that must not.
+- **A mistake becomes a rule.** Each defect is written down with the rule it produced, and where a tool can hold the rule, the rule goes into the tool.
+
+## Recent
+
+- 29 Nov 2026: second place at the 12th CASSINI Hackathon in Espoo with GridGuard, and first of the teams on Fingrid's challenge, Resilient Finland. A team of four, one weekend: [try the demo](https://gridguard.sunrisesoftware.app).
+- 8 Nov 2026: third of fifteen at Since AI 2026, Elisa's challenge in Turku, built alone over three days: [Silent context](https://sunrisesoftware.app/silent-context/), [the code](https://github.com/pkorrrhonen-cmd/silent-context).
+- 18 Oct 2026: As Prescribed, for the AMD Developer Hackathon: a physiotherapy session turned into the patient's home program, every line traced back to the session. Synthetic data only. The code is public, and so is [the demo](https://asprescribed.sunrisesoftware.app).
 
 ## What I build
 
@@ -41,24 +68,11 @@ Most of my repositories are private: client work and products that are not relea
 
 <!-- facts:end -->
 
-Day work: development manager at a rehabilitation company, building digital health software to clinical and regulatory standards.
+### In development
 
-## Recent
+- **AvoQ**: a desktop application for building software with AI models the user connects freely, made for a person who has not coded before. In development since October 2026, in my own use, not released.
 
-- 8 Nov 2026: third of fifteen at Since AI 2026, Elisa's challenge in Turku, built alone over three days: [Silent context](https://sunrisesoftware.app/silent-context/), [the code](https://github.com/pkorrrhonen-cmd/silent-context).
-- 18 Oct 2026: As Prescribed, for the AMD Developer Hackathon: a physiotherapy session turned into the patient's home program, every line traced back to the session. Synthetic data only, never opened to the public.
-
-## How I work
-
-The whole family is held in **Atlas**, a workspace of my own: one machine-readable model of every system, module, connection and decision, and every view derived from it. A React Flow viewer renders it. An MCP server serves it to Claude chat and to Claude Code, which are the pair I build with. Atlas Connect, a phone app, gives each project's partner the same picture: the timeline, the decisions that are theirs, what is waiting on whom. And a set of instruments keeps the model honest against the repositories: drift baselines between model and code, a render harness that draws a product in a pinned image and compares it to a committed baseline, a security lens over semgrep and osv-scanner with its own baselines, a mutation gate, and an idea funnel whose measurements are pre-registered before they run.
-
-Rules that the instruments taught me, each paid for by a defect they caught:
-
-- Only *unchanged* is a pass. A run that could not compare has not checked anything, and a gate that answers a slightly different question passes the very thing it exists to catch.
-- An absence carries its cause, and a placeholder carries its status, in the type rather than in a comment. Otherwise a missing prediction reads as "nothing logged yet" and an unmeasured value reads as a measurement.
-- A claim about the outside world is measured by calling it, and measured again before it is trusted. An injected fetch makes a module testable and blind to whether the URL is real.
-- One subject is never enough to see an instrument's blind spot. The blind spot is where the instrument ends, and it takes a second product, a second corpus or a second model family to find it.
-- I do not prototype. The first version ships, on a branch, through CI, squash-merged, with the decision written down as an ADR in the model.
+Day work: development manager and data protection officer at a rehabilitation company, building digital health software to clinical and regulatory standards.
 
 ## Infrastructure
 
