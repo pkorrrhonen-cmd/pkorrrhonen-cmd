@@ -4,26 +4,26 @@
 
 Full-stack AI Developer in Tampere, Finland. I build AI systems end to end and lead the work around them: people, agents and decisions in one place. I work through [Sunrise Software Oy](https://sunrisesoftware.app), the company I founded in 2025.
 
-Twenty years in clinical physiotherapy. Twenty-five years of overclocking, ten of them professionally under the alias SF3D. Now I design and build complete software systems with AI agents, from the data model and the infrastructure to the interface and the operations. The work is organized and controlled in Atlas, a platform I built for this purpose: plans, decisions, every change and logs in one place, and nothing is done without an audit trail.
+Twenty years in clinical physiotherapy. Twenty-five years of overclocking, ten of them professionally under the alias SF3D. Now I design and build complete software systems with AI agents, from the data model and the infrastructure to the interface and the operations. The work is organized and controlled in Atlas, a control plane I built for this purpose: plans, decisions, every change and logs in one place, and nothing is done without an audit trail.
 
 Most of my repositories are private: client work and products that are not released yet. This page is the public description of what they contain, and the contribution graph counts the private ones.
 
 ## How I work
 
-I run my projects from **Atlas**, a workspace I built for it. Its front page shows what I have not read, what waits for my approval and what waits for my decision, and I act on a row where I read it. Every system is held in one model: its modules, the connections between them, and the decisions with their reasons. A project's timeline shows on my phone what is decided, what is waiting and on whom, and what comes next.
+I run my projects from **Atlas**, a control plane I built for it. Its front page shows what I have not read, what waits for my approval and what waits for my decision, and I act on a row where I read it. Every system is held in one model: its modules, the connections between them, and the decisions with their reasons. A project's timeline shows on my phone what is decided, what is waiting and on whom, and what comes next.
 
-A project in Atlas can be opened to a partner by name, and they see only what they were given. They join with their own Claude or with Atlas Connect, the phone app I built: messages, files, the timeline and the work list. A decision that is theirs waits for them there and is recorded under their name with the date.
+A project in Atlas can be opened to a partner by name, and they see only what they were given. They join with their own LLM agents or with Atlas Connect, the phone app I built: messages, files, the timeline and the work list. A decision that is theirs waits for them there and is recorded under their name with the date.
 
-At the CASSINI hackathon in November 2026 our team of four worked in one team room in Atlas, each with their own LLM connected (Mistral, Claude or GPT), where everyone could read every document. Two of us wrote code in one repository, each with our own Claude Code, so I built a code channel during the event: the two sessions told each other in short lines where they were: working, blocked, waiting for review, done, handing over or asking.
+At the CASSINI hackathon in November 2026 our team of four worked in one team workspace in Atlas, each with their own LLM connected (Mistral, Claude or GPT), where everyone could read every document. Two of us wrote code in one repository, each with our own Claude Code, so I built a code channel during the event: the two sessions told each other in short lines where they were: working, blocked, waiting for review, done, handing over or asking.
 
-A decision is recorded with its reason and the name of who made it. After I decide, a room of models from two vendors answers the same question without being told my choice, and when it disagrees I read its reasons and decide again ([how the rooms work](https://sunrisesoftware.app/rooms/)). Every change to the decision records goes into a log built as a Merkle tree, timestamped by three outside services, and a one-file verifier checks it without Atlas.
+A decision is recorded with its reason and the name of who made it. After I decide, a decision room, models from two model families, answers the same question without being told my choice, and when it disagrees I read its reasons and decide again ([how the decision rooms work](https://sunrisesoftware.app/rooms/)). Every change to the decision records goes into a tamper-evident log: a Merkle tree, timestamped by three independent timestamp authorities. A one-file independent verifier checks it without Atlas.
 
 ## How the work is kept true
 
 I build with AI agents. This is the structure the work runs inside:
 
 - **The contract comes first.** Before an agent builds, I write what it owns and the conditions the result must meet. Its report is a claim: I read the result myself.
-- **Nothing closes on its maker's word.** In Atlas a finished task is closed by a second model that sees only the evidence, and a dispute comes to me.
+- **Nothing closes on its maker's word.** In Atlas a finished task is closed by a model from another model family that sees only the evidence, and a dispute comes to me.
 - **The model is checked against the code every day.** Each repository's main branch is compared with the model daily, so the description cannot drift from what is built.
 - **A fact is read from its source.** What a public page says about a product is read from that product's repository when the page is written, never from memory or a summary.
 - **A guard has to be able to fail.** Every check that forbids something carries its own test: text that must be caught and text that must not.
