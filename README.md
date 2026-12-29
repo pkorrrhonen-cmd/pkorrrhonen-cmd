@@ -4,7 +4,7 @@
 
 Full-stack AI Developer in Tampere, Finland. I build AI systems end to end and lead the work around them: people, agents and decisions in one place. I work through [Sunrise Software Oy](https://sunrisesoftware.app), the company I founded in 2025.
 
-Twenty years in clinical physiotherapy. Twenty-five years of overclocking, ten of them professionally under the alias SF3D. Now I design and build complete software systems with AI agents, from the data model and the infrastructure to the interface and the operations. None of it is improvised: the work runs inside a system that records every decision and every change, and that system is developed along with the products.
+Twenty years in clinical physiotherapy. Twenty-five years of overclocking, ten of them professionally under the alias SF3D. Now I design and build complete software systems with AI agents, from the data model and the infrastructure to the interface and the operations. The work is organized and controlled in Atlas, a platform I built for this purpose: plans, decisions, every change and logs in one place, and nothing is done without an audit trail.
 
 Most of my repositories are private: client work and products that are not released yet. This page is the public description of what they contain, and the contribution graph counts the private ones.
 
@@ -14,13 +14,13 @@ I run my projects from **Atlas**, a workspace I built for it. Its front page sho
 
 A project in Atlas can be opened to a partner by name, and they see only what they were given. They join with their own Claude or with Atlas Connect, the phone app I built: messages, files, the timeline and the work list. A decision that is theirs waits for them there and is recorded under their name with the date.
 
-At the CASSINI hackathon in November 2026 our team of four worked in one team room in Atlas, each with their own Claude, where everyone could read every document. Two of us wrote code in one repository, each with our own Claude Code, so I built a code channel during the event: the two sessions told each other in short lines where they were: working, blocked, waiting for review, done, handing over or asking.
+At the CASSINI hackathon in November 2026 our team of four worked in one team room in Atlas, each with their own LLM connected (Mistral, Claude or GPT), where everyone could read every document. Two of us wrote code in one repository, each with our own Claude Code, so I built a code channel during the event: the two sessions told each other in short lines where they were: working, blocked, waiting for review, done, handing over or asking.
 
 A decision is recorded with its reason and the name of who made it. After I decide, a room of models from two vendors answers the same question without being told my choice, and when it disagrees I read its reasons and decide again ([how the rooms work](https://sunrisesoftware.app/rooms/)). Every change to the decision records goes into a log built as a Merkle tree, timestamped by three outside services, and a one-file verifier checks it without Atlas.
 
 ## How the work is kept true
 
-I build with AI agents, and nothing is left to chance. This is the structure the work runs inside:
+I build with AI agents. This is the structure the work runs inside:
 
 - **The contract comes first.** Before an agent builds, I write what it owns and the conditions the result must meet. Its report is a claim: I read the result myself.
 - **Nothing closes on its maker's word.** In Atlas a finished task is closed by a second model that sees only the evidence, and a dispute comes to me.
