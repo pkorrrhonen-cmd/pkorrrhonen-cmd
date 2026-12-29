@@ -51,7 +51,7 @@ I build with AI agents. This is the structure the work runs inside:
 | Product | What it is | State | Where |
 |---|---|---|---|
 | Somnus | The home server for the work that needs a GPU: a language factory that produces Finnish training material, a research platform for small local models, and CI and security scans for part of the family's repositories. The audio research behind MasterForge's Smart Preparation was done on it in September 2026. | In use · home AMD box · 2026 → | [sf3d.fi](https://sf3d.fi) (lab notes) |
-| Atlas | The backbone of the work: every project, every partner and every decision in one place, so nothing drifts from what matters. | In use · 2026 → | Access-protected · [how the decision rooms work](https://sunrisesoftware.app/rooms/) |
+| Atlas | The control plane of the work: every project, every partner and every decision in one place, so nothing drifts from what matters. | In use · 2026 → | Access-protected · [how the decision rooms work](https://sunrisesoftware.app/rooms/) |
 
 ### Also in production
 
@@ -60,7 +60,7 @@ I build with AI agents. This is the structure the work runs inside:
 | Virustutka | Open, login-free respiratory virus situation monitor and early warning for Finland, built on THL and ECDC open data. | Live · 2026 → | [virustutka.app](https://virustutka.app) |
 | Ultra Gravel | Finland-wide gravel route planner and navigator built on authoritative national geodata (MML topographic database, Digiroad) rather than OpenStreetMap. | Live · 2026 → | [ultragravel.app](https://ultragravel.app) |
 | TilastoSilta | Finnish statistics, visualized and shareable, across public data sources with semantic search. | Live · 2026 → | [tilastosilta.fi](https://tilastosilta.fi) |
-| SF3D AI Lab | Research notes on multi-agent cognition running on AMD RDNA4 hardware: lab notes, negative results included, and a news feed assembled by agents. | Live · 2026 → | [sf3d.fi](https://sf3d.fi) |
+| SF3D AI Lab | Research notes on multi-agent cognition running on AMD RDNA4 hardware: lab notes, negative results included, and a news feed assembled by an agent. | Live · 2026 → | [sf3d.fi](https://sf3d.fi) |
 | ReviewGlass | Open source (Apache-2.0). A Windows 11 desktop companion for AI-assisted coding sessions: a magnifier glass over the session, a panel of every running session with the account quota, and the agent's edits as a live diff. Tauri v2, Rust core. | Pre-alpha · daily use · 2026 → | [github.com/Sunrisesoftware-app/reviewglass](https://github.com/Sunrisesoftware-app/reviewglass) |
 | HomeTeam | The application my family runs the week on: a shared Today view for the day's tasks and the family calendar, and an economy each family sets for itself. | In use · my own family · 2026 → | [sunrisesoftware.app/hometeam](https://sunrisesoftware.app/hometeam/) |
 | Salpa Defence | Local AI for companies whose material cannot leave the building. Sales demo in production since July 2026. The product's final form is not decided. | Venture · 2026 → | private demo |
