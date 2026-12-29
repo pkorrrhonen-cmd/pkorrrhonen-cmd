@@ -87,4 +87,4 @@ SF3D, 2006 to 2016: multiple world records in 3D and calculation benchmarks, the
 
 ## Contact
 
-pete@sunrisesoftware.app · [sunrisesoftware.app](https://sunrisesoftware.app) · Tampere, Finland
+pete@sunrisesoftware.app · [sunrisesoftware.app](https://sunrisesoftware.app) · [LinkedIn](https://www.linkedin.com/in/petri-korhonen-8ab890434/) · Tampere, Finland
